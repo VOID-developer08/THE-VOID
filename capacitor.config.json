@@ -1,0 +1,6 @@
+{
+  "appId": "uz.thevoid.game",
+  "appName": "THE VOID",
+  "webDir": "www",
+  "android": { "backgroundColor": "#060807" }
+}
